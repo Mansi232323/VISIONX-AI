@@ -1,0 +1,6 @@
+{
+  "name": "VISIONX AI",
+  "description": "Real-time AI-powered computer vision, facial analysis, multi-object detection, hand tracking, air drawing, and gesture interaction system.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
