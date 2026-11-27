@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VISIONX AI — See. Understand. Interact. Create.</title>
+    <meta name="description" content="Real-time AI-powered computer vision, facial analysis, multi-object detection, hand tracking, air drawing, and gesture interaction system." />
+    <meta property="og:title" content="VISIONX AI — See. Understand. Interact. Create." />
+    <meta property="og:description" content="Real-time AI-powered computer vision, facial analysis, multi-object detection, hand tracking, air drawing, and gesture interaction system." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-C0C3Mj4b.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CnZV1kkp.css">
+  </head>
+  <body class="bg-[#0B0F17] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
+    <div id="root"></div>
+    <script>
+      (function () {
+        if (!window.location.hostname.endsWith('github.io')) return;
+        if (window.location.pathname.indexOf('/docs') !== -1) return;
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            var root = document.getElementById('root');
+            if (root && root.childElementCount === 0) {
+              fetch('./docs/index.html', { method: 'HEAD' })
+                .then(function (res) {
+                  if (res.ok) {
+                    window.location.replace('./docs/');
+                  }
+                })
+                .catch(function () {});
+            }
+          }, 350);
+        });
+      })();
+    </script>
+  </body>
+</html>
