@@ -661,45 +661,6 @@ http://localhost:5173
 
 ---
 
-# 📸 Screenshots & Visual Demonstration
-
-Add actual application screenshots here to showcase the working project.
-
-### 01. Main Dashboard
-
-![VISIONX AI Dashboard](assets/screenshots/dashboard.png)
-
-### 02. Facial Analysis
-
-![Facial Analysis](assets/screenshots/facial-analysis.png)
-
-### 03. Multi-Object Detection
-
-![Object Detection](assets/screenshots/object-detection.png)
-
-### 04. Hand Gesture Recognition
-
-![Hand Gesture Recognition](assets/screenshots/hand-gesture.png)
-
-### 05. Air Drawing Studio
-
-![Air Drawing Studio](assets/screenshots/air-drawing.png)
-
-### 06. YouTube Interaction
-
-![YouTube Workspace](assets/screenshots/youtube-workspace.png)
-
-### 07. Google Search Workspace
-
-![Google Search](assets/screenshots/google-search.png)
-
-### 08. Performance Dashboard
-
-![Performance Dashboard](assets/screenshots/performance-dashboard.png)
-
-*Replace these image paths with screenshots committed to your repository.*
-
----
 
 # 📊 Dashboard & Performance Analytics
 
