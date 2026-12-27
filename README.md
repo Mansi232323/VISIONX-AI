@@ -30,33 +30,6 @@
 
 ---
 
-## 📌 Table of Contents
-
-- [About the Project](#-about-the-project)
-- [Live Demo & Project Video](#-live-demo--project-video)
-- [Project Highlights](#-project-highlights)
-- [Features](#-features)
-- [System Architecture](#-system-architecture)
-- [Complete AI Workflow](#-complete-ai-workflow)
-- [Interactive Flowcharts](#-interactive-flowcharts)
-- [Gesture Recognition](#-gesture-recognition)
-- [Air Drawing & Shape Recognition](#-air-drawing--shape-recognition)
-- [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
-- [Installation & Setup](#-installation--setup)
-- [Application Usage](#-application-usage)
-- [Dashboard & Analytics](#-dashboard--analytics)
-- [Privacy & Security](#-privacy--security)
-- [Performance & Optimization](#-performance--optimization)
-- [Testing](#-testing)
-- [Deployment](#-deployment)
-- [Development Roadmap](#-development-roadmap)
-- [Future Enhancements](#-future-enhancements)
-- [Contributing](#-contributing)
-- [License](#-license)
-- [Developer](#-developer)
-
----
 
 # 🌟 About the Project
 
@@ -83,7 +56,7 @@ The goal is to explore how AI can make everyday computer interaction more natura
 # 🚀 Live Demo & Project Video
 
 <p align="center">
-  <a href="YOUR_LIVE_DEPLOYMENT_URL">
+  <a href="https://drive.google.com/file/d/17qYwXVlAySQcdK2zX8M45oBB3h0EuMYO/view?usp=sharing">
     <img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-00B86B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
@@ -91,9 +64,7 @@ The goal is to explore how AI can make everyday computer interaction more natura
 | Resource | Link |
 |---|---|
 | 🌐 Live Application | [Launch VISIONX AI](YOUR_LIVE_DEPLOYMENT_URL) |
-| 🎬 Full Project Demonstration | [Watch Demo Video](YOUR_DEMO_VIDEO_URL) |
-| 💻 GitHub Repository | [Explore Source Code](YOUR_GITHUB_REPOSITORY_URL) |
-| 📄 Documentation | [Project Documentation](YOUR_DOCUMENTATION_URL) |
+  
 
 ### 🎥 Project Demonstration
 
