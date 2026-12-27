@@ -16,18 +16,6 @@
   Transform your webcam into an intelligent interface powered by facial analysis, object detection, hand gesture recognition, air drawing, and hands-free browser interaction.
 </p>
 
-<p align="center">
-  <a href="YOUR_LIVE_DEPLOYMENT_URL">
-    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit%20Application-16A34A?style=for-the-badge" />
-  </a>
-  <a href="YOUR_DEMO_VIDEO_URL">
-    <img src="https://img.shields.io/badge/▶_WATCH_DEMO-Project%20Video-EA4335?style=for-the-badge" />
-  </a>
-  <a href="YOUR_GITHUB_REPOSITORY_URL">
-    <img src="https://img.shields.io/badge/GITHUB-Repository-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
 ---
 
 
