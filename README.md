@@ -45,7 +45,7 @@ The goal is to explore how AI can make everyday computer interaction more natura
 
 <p align="center">
   <a href="https://drive.google.com/file/d/17qYwXVlAySQcdK2zX8M45oBB3h0EuMYO/view?usp=sharing">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-00B86B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-00B86B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
@@ -514,111 +514,6 @@ flowchart TD
 
 ---
 
-# 📁 Project Structure
-
-```text
-VISIONX-AI/
-│
-├── public/
-│   ├── models/
-│   ├── icons/
-│   └── assets/
-│
-├── assets/
-│   ├── screenshots/
-│   ├── demo-thumbnail.png
-│   ├── architecture.png
-│   └── demo.gif
-│
-├── src/
-│   ├── components/
-│   │   ├── Dashboard/
-│   │   ├── Camera/
-│   │   ├── FacialAnalysis/
-│   │   ├── ObjectDetection/
-│   │   ├── HandTracking/
-│   │   ├── GestureControls/
-│   │   ├── AirDrawing/
-│   │   ├── YouTubeWorkspace/
-│   │   └── VirtualKeyboard/
-│   │
-│   ├── core/
-│   │   ├── CameraManager.js
-│   │   ├── VisionEngine.js
-│   │   ├── GestureEngine.js
-│   │   └── PerformanceMonitor.js
-│   │
-│   ├── services/
-│   │   ├── FaceService.js
-│   │   ├── ObjectService.js
-│   │   ├── HandService.js
-│   │   └── ShapeRecognition.js
-│   │
-│   ├── utils/
-│   │   ├── geometry.js
-│   │   ├── smoothing.js
-│   │   └── tracking.js
-│   │
-│   ├── styles/
-│   ├── App.js
-│   └── main.js
-│
-├── tests/
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.js
-├── README.md
-├── .gitignore
-└── LICENSE
-```
-
-*Adapt this example to your actual repository structure.*
-
----
-
-# ⚙️ Installation & Setup
-
-## Prerequisites
-
-Make sure you have:
-
-- Node.js (LTS recommended).
-- npm.
-- Visual Studio Code.
-- Modern Chromium-based browser.
-- Webcam.
-- Internet connection for initial dependency and model loading.
-
-### Step 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/VISIONX-AI.git
-```
-
-### Step 2. Open the Project Folder
-
-```bash
-cd VISIONX-AI
-```
-
-### Step 3. Install Dependencies
-
-```bash
-npm install
-```
-
-### Step 4. Start Development Server
-
-```bash
-npm run dev
-```
-
-### Step 5. Open in Browser
-
-```text
-http://localhost:5173
-```
 
 ### Step 6. Allow Camera Permissions
 
@@ -737,64 +632,6 @@ Suggested testing checklist before publishing:
 
 ---
 
-# 🌐 Deployment
-
-VISIONX AI can be deployed as a browser-based application using a compatible static hosting or frontend hosting platform.
-
-### Recommended Deployment Platforms
-
-| Platform | Purpose | Website |
-|---|---|---|
-| Vercel | Frontend deployment | https://vercel.com |
-| Netlify | Web application hosting | https://www.netlify.com |
-| GitHub Pages | Static website hosting | https://pages.github.com |
-
-### General Deployment Steps
-
-1. Push the project to GitHub.
-2. Create a deployment project on your chosen platform.
-3. Connect your GitHub repository.
-4. Configure the build command according to `package.json`.
-5. Set the correct output directory.
-6. Deploy the application.
-7. Open the HTTPS deployment URL.
-8. Test camera access and AI model loading.
-
-**Important deployment considerations:**
-
-- Use HTTPS for camera permissions.
-- Ensure AI model assets can be loaded.
-- Configure correct asset paths.
-- Test browser compatibility.
-- Check model loading and inference after deployment.
-- Test embedded YouTube functionality.
-
-### Deployment Links
-
-- Live application: `YOUR_LIVE_DEPLOYMENT_URL`
-- GitHub repository: `YOUR_GITHUB_REPOSITORY_URL`
-- Demo video: `YOUR_DEMO_VIDEO_URL`
-
----
-
-# 🗺️ Development Roadmap
-
-```mermaid
-flowchart TD
-    A["01 Project Foundation"] --> B["02 Facial Analysis"]
-    B --> C["03 Object Detection"]
-    C --> D["04 Hand Tracking"]
-    D --> E["05 Gesture Recognition"]
-    E --> F["06 Air Drawing"]
-    F --> G["07 Browser Integration"]
-    G --> H["08 Dashboard Integration"]
-    H --> I["09 Testing & Optimization"]
-    I --> J["10 Deployment & Showcase"]
-
-    style A fill:#2563eb,color:#fff
-    style J fill:#15803d,color:#fff
-```
-
 ### Planned Enhancements
 
 - Custom-trained dynamic gesture classifier.
@@ -812,25 +649,6 @@ flowchart TD
 
 Contributions, suggestions, and improvements are welcome.
 
-### How to Contribute
-
-1. Fork the repository.
-2. Create a new feature branch.
-3. Implement your changes.
-4. Test your implementation.
-5. Commit your changes.
-6. Submit a Pull Request.
-
-```bash
-git checkout -b feature/new-feature
-
-git add .
-
-git commit -m "Add new feature"
-
-git push origin feature/new-feature
-```
-
 ---
 
 # 📜 License
@@ -838,29 +656,6 @@ git push origin feature/new-feature
 This project is distributed under the license specified in the repository's `LICENSE` file.
 
 If you intend to publish the project publicly, add a suitable license before accepting external contributions.
-
----
-
-# 👩‍💻 Developer
-
-<p align="center">
-  <b>MANSI KUSHWAHA</b>
-  <br/>
-  AI/ML Engineer | Data Scientist | Computer Vision Enthusiast
-  <br/><br/>
-  Passionate about developing intelligent systems through
-  Artificial Intelligence, Machine Learning, Computer Vision,
-  and Data Analytics.
-</p>
-
-<p align="center">
-  <a href="YOUR_GITHUB_PROFILE_URL">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
 
 ---
 
