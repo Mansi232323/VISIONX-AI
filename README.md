@@ -63,22 +63,9 @@ The goal is to explore how AI can make everyday computer interaction more natura
 
 | Resource | Link |
 |---|---|
-| 🌐 Live Application | [Launch VISIONX AI](YOUR_LIVE_DEPLOYMENT_URL) |
+| 🌐 Live Application | [Launch VISIONX AI](https://mansi232323.github.io/VISIONX-AI/) |
   
 
-### 🎥 Project Demonstration
-
-Watch the complete demonstration of VISIONX AI, including its computer vision modules, gesture recognition, drawing studio, and browser interaction.
-
-<p align="center">
-  <a href="YOUR_DEMO_VIDEO_URL">
-    <img src="assets/demo-thumbnail.png" alt="VISIONX AI Project Demo" width="85%" />
-  </a>
-  <br/>
-  <b>▶ Click the preview to watch the complete project demonstration.</b>
-</p>
-
-> Replace the thumbnail with your actual video thumbnail. For YouTube, you can also use a clickable YouTube thumbnail. GitHub README files do not natively play arbitrary Google Drive videos inline.
 
 ---
 
